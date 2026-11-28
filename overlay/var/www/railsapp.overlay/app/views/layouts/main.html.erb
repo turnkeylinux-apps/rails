@@ -6,7 +6,10 @@
     <%= yield :prehead %>
 
     <link rel="stylesheet" href="/tkl-webcp.css">
-    <style>#container-1 { max-width: 100%; }</style>
+    <style>
+      #container-1 { max-width: 100%; }
+      .fragment-content h2 { clear: both; }
+    </style>
 
     <%= csrf_meta_tags %>
 
