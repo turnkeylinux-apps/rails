@@ -1,3 +1,9 @@
+turnkey-rails-19.1 (1) turnkey; urgency=medium
+
+  * Display the Webmin image on the Rails control page.
+
+ -- Liraz Siri <liraz@liraz.org>  Sat, 28 Nov 2026 18:47:00 +0000
+
 turnkey-rails-19.0.3 (1) turnkey; urgency=medium
 
   * Highlights:
